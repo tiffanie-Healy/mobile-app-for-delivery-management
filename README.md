@@ -2,4 +2,4 @@
 
 ![Mobile App For Delivery Management](https://admin.ninjascode.com/wp-content/uploads/2025/repoImages/tiffanie/mobile%20app%20for%20delivery%20management.webp) 
 
-The Mobile App For Delivery Management frontend source code for our solution is completely open source. However, the API and backend is proprietary and can be accessed via a paid license. For more details, <a href="https://enatega.com/?utm_source=github&utm_medium=repo&utm_campaign=tiffanie-mobile-app-for-delivery-management" target="_blank">click here</a>.
+The Mobile App For Delivery Management frontend source code for our solution is completely open source. However, the API and backend is proprietary and can be accessed via a paid license. For more details, <a href="https://enatega.com/book-a-call/?utm_source=github&utm_medium=repo&utm_campaign=tiffanie-mobile-app-for-delivery-management" target="_blank">click here</a>.
